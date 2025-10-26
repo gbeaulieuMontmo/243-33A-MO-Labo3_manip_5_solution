@@ -1,5 +1,7 @@
+// 243-33A-MO Labo3_manip_5_solution
+// Solution du labo 3, manipulation 5
 #include <Arduino.h>
-#include "Personne.h"
+#include <Personne.h>
 
 // Petit programme de test pour la classe Personne
 
